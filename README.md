@@ -24,6 +24,8 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
 - **React 18**
 - **TypeScript 5**
 - **Tailwind CSS 3**
+- **PostgreSQL**
+- **Prisma 6**
 - **ESLint**
 
 ### Roadmap
@@ -50,13 +52,26 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
    npm install
    ```
 
-3. Run the development server:
+3. Copy `.env.example` to `.env` and add your PostgreSQL `DATABASE_URL`:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+4. Run the database migrations and generate the Prisma client:
+
+   ```bash
+   npx prisma migrate dev
+   npx prisma generate
+   ```
+
+5. Run the development server:
 
    ```bash
    npm run dev
    ```
 
-4. Open `http://localhost:3000/order` in your browser.
+6. Open `http://localhost:3000/order` in your browser.
 
 ### Author
 
@@ -78,6 +93,8 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
 - **React 18**
 - **TypeScript 5**
 - **Tailwind CSS 3**
+- **PostgreSQL**
+- **Prisma 6**
 - **ESLint**
 
 ### Roadmap
@@ -104,13 +121,26 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
    npm install
    ```
 
-3. Inicia el servidor de desarrollo:
+3. Copia `.env.example` a `.env` y añade tu `DATABASE_URL` de PostgreSQL:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+4. Ejecuta las migraciones de la base de datos y genera el cliente de Prisma:
+
+   ```bash
+   npx prisma migrate dev
+   npx prisma generate
+   ```
+
+5. Inicia el servidor de desarrollo:
 
    ```bash
    npm run dev
    ```
 
-4. Abre `http://localhost:3000/order` en tu navegador.
+6. Abre `http://localhost:3000/order` en tu navegador.
 
 ### Autor
 
