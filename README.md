@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# Grilled 4you
 
-First, run the development server:
+Self-service restaurant kiosk and kitchen management web application.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+[English](#english) | [Español](#español)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+</div>
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## English
 
-## Learn More
+### What the project does
 
-To learn more about Next.js, take a look at the following resources:
+**Grilled 4you** is a Full Stack web application for a grill house restaurant. It works both as a self-service digital kiosk for customers and as a management panel for the kitchen and restaurant staff.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, coffees, desserts, and grill plates), build their order, send it to the kitchen, and check a public screen to see when their food is ready to pick up. On the administration side, staff can view pending orders in the kitchen, mark them as completed, and manage the full product catalog.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Tech Stack
 
-## Deploy on Vercel
+- **Next.js 14** (App Router)
+- **React 18**
+- **TypeScript 5**
+- **Tailwind CSS 3**
+- **ESLint**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Roadmap
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [x] Initial Next.js App Router setup, typography, and base order layout (`/order`)
+- [ ] Database connection, initial menu data, and category navigation
+- [ ] Interactive order summary (cart), validation, and order creation
+- [ ] Admin panel for pending kitchen orders and product catalog with pagination and search
+- [ ] Forms to create and edit products with image upload
+- [ ] Automatic live updates for kitchen orders and the public ready-to-pick-up screen
+
+### Local Installation
+
+1. Clone the repository and enter the project folder:
+
+   ```bash
+   git clone <repository-url>
+   cd grilled-4you
+   ```
+
+2. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open `http://localhost:3000/order` in your browser.
+
+### Author
+
+Developed as part of **The Puchades Project** — [https://thepuchadesproject.com](https://thepuchadesproject.com)
+
+---
+
+## Español
+
+### Qué hace el proyecto
+
+**Grilled 4you** es una aplicación web Full Stack pensada para un restaurante especializado en comida a la parrilla. Funciona tanto como kiosco digital de autopedido para los clientes como panel de gestión para cocina y administración.
+
+Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos calientes, acompañamientos, bebidas, cafés, postres y platos a la brasa), armar su pedido, enviarlo a cocina y consultar una pantalla pública de pedidos listos para recoger. Desde el panel de administración, el personal puede gestionar las órdenes pendientes en cocina, marcarlas como completadas y administrar el catálogo completo de productos.
+
+### Tech Stack
+
+- **Next.js 14** (App Router)
+- **React 18**
+- **TypeScript 5**
+- **Tailwind CSS 3**
+- **ESLint**
+
+### Roadmap
+
+- [x] Configuración inicial en Next.js App Router, tipografía y layout base de pedidos (`/order`)
+- [ ] Conexión a base de datos, carga inicial de la carta y navegación por categorías
+- [ ] Resumen interactivo del pedido (carrito), validación y envío de órdenes
+- [ ] Panel de administración de órdenes en cocina y catálogo con paginación y buscador
+- [ ] Formularios de creación y edición de productos con subida de imágenes
+- [ ] Actualización automática en tiempo real para cocina y pantalla pública de pedidos listos
+
+### Instalación local
+
+1. Clona el repositorio y entra en la carpeta del proyecto:
+
+   ```bash
+   git clone <repository-url>
+   cd grilled-4you
+   ```
+
+2. Instala las dependencias:
+
+   ```bash
+   npm install
+   ```
+
+3. Inicia el servidor de desarrollo:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Abre `http://localhost:3000/order` en tu navegador.
+
+### Autor
+
+Desarrollado como parte de **The Puchades Project** — [https://thepuchadesproject.com](https://thepuchadesproject.com)
