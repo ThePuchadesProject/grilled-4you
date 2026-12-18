@@ -1,6 +1,7 @@
 import { Product } from "@/src/generated/prisma/client";
 import { formatCurrency } from "@/src/utils";
 import Image from "next/image";
+import AddProductButton from "./AddProductButton";
 
 type ProductCardProps = {
   product: Product;
@@ -20,12 +21,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         <p className="mt-5 font-black text-4xl text-[#D7342A]">
           {formatCurrency(product.price)}
         </p>
-        <button
-          type="button"
-          className="bg-[#D7342A] hover:bg-[#AE261E] text-white w-full mt-5 p-3 uppercase font-bold cursor-pointer"
-        >
-          Add
-        </button>
+        <AddProductButton product={product} />
       </div>
     </div>
   );

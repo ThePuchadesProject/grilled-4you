@@ -13,7 +13,7 @@ export default function CategoryIcon({ category }: CategoryIconProps) {
   const params = useParams<{ category: string }>();
   return (
     <div
-      className={`${category.slug === params.category ? "bg-amber-400 text-black" : ""} flex items-center gap-4 w-full p-3`}
+      className={`${category.slug === params.category ? "bg-[#d45e58]" : ""} flex items-center gap-4 w-full p-3`}
     >
       <div className="relative size-16">
         <Image
