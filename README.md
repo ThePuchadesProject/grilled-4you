@@ -58,11 +58,12 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
    cp .env.example .env
    ```
 
-4. Run the database migrations and generate the Prisma client:
+4. Run the database migrations, generate the Prisma client, and seed the initial menu data:
 
    ```bash
    npx prisma migrate dev
    npx prisma generate
+   npx prisma db seed
    ```
 
 5. Run the development server:
@@ -127,11 +128,12 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
    cp .env.example .env
    ```
 
-4. Ejecuta las migraciones de la base de datos y genera el cliente de Prisma:
+4. Ejecuta las migraciones de la base de datos, genera el cliente de Prisma y carga los datos iniciales de la carta:
 
    ```bash
    npx prisma migrate dev
    npx prisma generate
+   npx prisma db seed
    ```
 
 5. Inicia el servidor de desarrollo:
