@@ -31,7 +31,7 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
 ### Roadmap
 
 - [x] Initial Next.js App Router setup, typography, and base order layout (`/order`)
-- [ ] Database connection, initial menu data, and category navigation
+- [x] Database connection, initial menu data, and category navigation
 - [ ] Interactive order summary (cart), validation, and order creation
 - [ ] Admin panel for pending kitchen orders and product catalog with pagination and search
 - [ ] Forms to create and edit products with image upload
@@ -101,7 +101,7 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
 ### Roadmap
 
 - [x] Configuración inicial en Next.js App Router, tipografía y layout base de pedidos (`/order`)
-- [ ] Conexión a base de datos, carga inicial de la carta y navegación por categorías
+- [x] Conexión a base de datos, carga inicial de la carta y navegación por categorías
 - [ ] Resumen interactivo del pedido (carrito), validación y envío de órdenes
 - [ ] Panel de administración de órdenes en cocina y catálogo con paginación y buscador
 - [ ] Formularios de creación y edición de productos con subida de imágenes

@@ -1,14 +1,19 @@
+"use client";
+
 import { Category } from "@/src/generated/prisma/client";
 import Image from "next/image";
+import { useParams } from "next/navigation";
+import Link from "next/link";
 
 type CategoryIconProps = {
   category: Category;
 };
 
 export default function CategoryIcon({ category }: CategoryIconProps) {
+  const params = useParams<{ category: string }>();
   return (
     <div
-      className={`flex items-center gap-4 w-full border-t border-gray-600 p-3 last-of-type:border-b`}
+      className={`${category.slug === params.category ? "bg-amber-400 text-black" : ""} flex items-center gap-4 w-full p-3`}
     >
       <div className="relative size-16">
         <Image
@@ -17,7 +22,9 @@ export default function CategoryIcon({ category }: CategoryIconProps) {
           fill
         />
       </div>
-      <p className="text-lg font-bold">{category.name}</p>
+      <Link className="text-lg font-bold" href={`/order/${category.slug}`}>
+        {category.name}
+      </Link>
     </div>
   );
 }
