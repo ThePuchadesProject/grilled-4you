@@ -12,7 +12,7 @@ export default function OrderSummary() {
     [order],
   );
   return (
-    <aside className="md:h-screen md:overflow-y-scroll md:w-64 lg:w-96 p-5 bg-white">
+    <aside className="md:h-screen md:overflow-y-auto md:w-72 lg:w-80 xl:w-96 md:shrink-0 p-5 bg-white">
       <h1 className="text-4xl text-center font-black">Your order</h1>
 
       {order.length === 0 ? (
@@ -23,7 +23,7 @@ export default function OrderSummary() {
             <ProductDetails key={item.id} item={item} />
           ))}
 
-          <p className="text-2xl mt-20 text-center">
+          <p className="text-2xl mt-10 text-center">
             Total to pay: {""}
             <span className="font-bold">{formatCurrency(total)}</span>
           </p>

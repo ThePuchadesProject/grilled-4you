@@ -30,12 +30,12 @@ export default function ProductDetails({ item }: ProductDetailsProps) {
         <p className="text-2xl text-[#D7342A] font-black">
           {formatCurrency(item.price)}
         </p>
-        <div className="flex gap-5 px-10 py-2 bg-gray-100 w-fit rounded-lg">
+        <div className="flex gap-5 px-5 py-2 bg-gray-100 w-fit rounded-lg items-center">
           <button
             type="button"
             onClick={() => decreaseQuantity(item.id)}
             disabled={disableDecreaseButton}
-            className="disabled:opacity-20"
+            className="cursor-pointer disabled:opacity-20 disabled:cursor-not-allowed"
           >
             <MinusIcon className="h-6 w-6" />
           </button>
@@ -45,7 +45,7 @@ export default function ProductDetails({ item }: ProductDetailsProps) {
           <button
             type="button"
             onClick={() => increaseQuantity(item.id)}
-            className="disabled:opacity-10"
+            className="cursor-pointer disabled:opacity-20 disabled:cursor-not-allowed"
             disabled={disableIncreaseButton}
           >
             <PlusIcon className="h-6 w-6" />

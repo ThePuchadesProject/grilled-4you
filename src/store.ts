@@ -4,6 +4,8 @@ import { Product } from "./generated/prisma/client";
 import { MIN_ITEMS, MAX_ITEMS } from "./constants";
 interface Store {
   order: OrderItem[];
+  mobileTab: "menu" | "order";
+  setMobileTab: (tab: "menu" | "order") => void;
   addToOrder: (product: Product) => void;
   increaseQuantity: (id: Product["id"]) => void;
   decreaseQuantity: (id: Product["id"]) => void;
@@ -12,6 +14,8 @@ interface Store {
 
 export const useStore = create<Store>((set, get) => ({
   order: [],
+  mobileTab: "menu",
+  setMobileTab: (tab) => set({ mobileTab: tab }),
 
   addToOrder: (product) => {
     let order: OrderItem[] = [];
