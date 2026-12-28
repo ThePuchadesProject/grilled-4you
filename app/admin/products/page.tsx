@@ -34,30 +34,29 @@ export default async function ProductsPage({
 
   if (page < 0) redirect("/admin/products");
 
-  const productsData = getProducts(page, pageSize);
-  const totalProductsData = productCount();
-  const [products, totalProducts] = await Promise.all([
-    productsData,
-    totalProductsData,
+  const [products, totalProducts, categories] = await Promise.all([
+    getProducts(page, pageSize),
+    productCount(),
+    prisma.category.findMany(),
   ]);
 
   const totalPages = Math.ceil(totalProducts / pageSize);
 
-  if (page > totalPages) redirect("/admin/products");
+  if (totalPages > 0 && page > totalPages) redirect("/admin/products");
 
   return (
     <>
       <Heading>Manage Products</Heading>
 
-      <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+      <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
         <Link
           href={"/admin/products/new"}
-          className="bg-[#FFB31A] hover:bg-[#e5a015] text-[#201C1A] w-full lg:w-auto rounded-md text-base px-6 py-2.5 text-center font-bold transition-colors cursor-pointer"
+          className="bg-[#FFB31A] hover:bg-[#e5a015] text-[#201C1A] w-full lg:w-auto shrink-0 rounded-md text-base px-6 py-2.5 text-center font-bold transition-colors cursor-pointer"
         >
           Create Product
         </Link>
 
-        <ProductSearchForm />
+        <ProductSearchForm categories={categories} />
       </div>
 
       <ProductTable products={products} />
