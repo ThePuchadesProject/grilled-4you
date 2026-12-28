@@ -25,6 +25,8 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
 - **TypeScript 5**
 - **Tailwind CSS 3**
 - **Zustand 5**
+- **Zod 4**
+- **React-Toastify**
 - **Heroicons**
 - **PostgreSQL**
 - **Prisma 6**
@@ -97,6 +99,8 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
 - **TypeScript 5**
 - **Tailwind CSS 3**
 - **Zustand 5**
+- **Zod 4**
+- **React-Toastify**
 - **Heroicons**
 - **PostgreSQL**
 - **Prisma 6**

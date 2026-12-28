@@ -1,6 +1,7 @@
 import MobileOrderShell from "@/components/order/MobileOrderShell";
 import OrderSidebar from "@/components/order/OrderSidebar";
 import OrderSummary from "@/components/order/OrderSummary";
+import ToastNotification from "@/components/ui/ToastNotification";
 
 export default function OrderLayout({
   children,
@@ -8,7 +9,11 @@ export default function OrderLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <MobileOrderShell sidebar={<OrderSidebar />} summary={<OrderSummary />}>
+    <MobileOrderShell
+      sidebar={<OrderSidebar />}
+      summary={<OrderSummary />}
+      notification={<ToastNotification />}
+    >
       {children}
     </MobileOrderShell>
   );
