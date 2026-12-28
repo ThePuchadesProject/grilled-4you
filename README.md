@@ -39,7 +39,7 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
 - [x] Database connection, initial menu data, and category navigation
 - [x] Interactive order summary (cart), validation, and order creation
 - [x] Admin panel for pending kitchen orders and product catalog with pagination and search
-- [x] Forms to create and edit products with image upload
+- [x] Forms to create, edit, and delete products with image upload
 - [ ] Automatic live updates for kitchen orders and the public ready-to-pick-up screen
 
 ### Local Installation
@@ -114,7 +114,7 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
 - [x] Conexión a base de datos, carga inicial de la carta y navegación por categorías
 - [x] Resumen interactivo del pedido (carrito), validación y envío de órdenes
 - [x] Panel de administración de órdenes en cocina y catálogo con paginación y buscador
-- [x] Formularios de creación y edición de productos con subida de imágenes
+- [x] Formularios de creación, edición y borrado de productos con subida de imágenes
 - [ ] Actualización automática en tiempo real para cocina y pantalla pública de pedidos listos
 
 ### Instalación local
