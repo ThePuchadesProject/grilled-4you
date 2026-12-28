@@ -1,12 +1,28 @@
+"use client";
+
 import { completeOrder } from "@/actions/complete-order-action";
 import { OrderWithProducts } from "@/src/types";
 import { formatCurrency } from "@/src/utils";
+import { useState } from "react";
+import { toast } from "react-toastify";
 
 type OrderCardProps = {
   order: OrderWithProducts;
+  onOrderCompleted?: () => void;
 };
 
-export default function OrderCard({ order }: OrderCardProps) {
+export default function OrderCard({ order, onOrderCompleted }: OrderCardProps) {
+  const [isCompleting, setIsCompleting] = useState(false);
+
+  const handleCompleteOrder = async (formData: FormData) => {
+    setIsCompleting(true);
+    await completeOrder(formData);
+    setIsCompleting(false);
+    toast.success(`Order for ${order.name} completed`);
+    // Refrescamos al instante la lista de SWR sin esperar al intervalo
+    onOrderCompleted?.();
+  };
+
   return (
     <section
       aria-labelledby="summary-heading"
@@ -46,12 +62,13 @@ export default function OrderCard({ order }: OrderCardProps) {
         </dl>
       </div>
 
-      <form action={completeOrder}>
+      <form action={handleCompleteOrder}>
         <input type="hidden" value={order.id} name="order_id" />
         <input
           type="submit"
-          className="bg-[#D7342A] hover:bg-[#AE261E] text-white w-full mt-2 p-3 uppercase font-bold cursor-pointer rounded"
-          value="Mark Order as Completed"
+          disabled={isCompleting}
+          className="bg-[#D7342A] hover:bg-[#AE261E] disabled:opacity-50 disabled:cursor-not-allowed text-white w-full mt-2 p-3 uppercase font-bold transition-colors cursor-pointer rounded"
+          value={isCompleting ? "Completing..." : "Mark Order as Completed"}
         />
       </form>
     </section>
