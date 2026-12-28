@@ -43,4 +43,5 @@ export const ProductSchema = z.object({
     })
     .int({ message: "Invalid category" })
     .min(1, { message: "The category is mandatory" }),
+  image: z.string().min(1, { message: "The image is mandatory" }),
 });

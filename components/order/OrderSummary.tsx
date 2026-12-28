@@ -2,7 +2,7 @@
 
 import { useStore } from "@/src/store";
 import ProductDetails from "./ProductDetails";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { formatCurrency } from "@/src/utils";
 import { createOrder } from "@/actions/create-order-action";
 import { OrderSchema } from "@/src/schema";
@@ -11,6 +11,7 @@ import { toast } from "react-toastify";
 export default function OrderSummary() {
   const order = useStore((state) => state.order);
   const clearOrder = useStore((state) => state.clearOrder);
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const total = useMemo(
     () => order.reduce((total, item) => total + item.quantity * item.price, 0),
     [order],
@@ -32,11 +33,15 @@ export default function OrderSummary() {
       return;
     }
 
+    setIsSubmitting(true);
     const response = await createOrder(data);
+    setIsSubmitting(false);
+
     if (response?.errors) {
       response.errors.forEach((issue) => {
         toast.error(issue.message);
       });
+      return;
     }
 
     toast.success("Order Placed Successfully");
@@ -69,8 +74,9 @@ export default function OrderSummary() {
             />
             <input
               type="submit"
-              className="py-2 rounded uppercase text-white bg-black w-full text-center cursor-pointer font-bold"
-              value="Confirm order"
+              disabled={isSubmitting}
+              className="py-2 rounded uppercase text-white bg-black disabled:opacity-50 disabled:cursor-not-allowed w-full text-center cursor-pointer font-bold"
+              value={isSubmitting ? "Sending..." : "Confirm order"}
             />
           </form>
         </div>

@@ -27,7 +27,8 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
 - **Zustand 5**
 - **Zod 4**
 - **React-Toastify**
-- **Heroicons**
+- **Cloudinary** (`next-cloudinary`)
+- **Heroicons** & **React Icons**
 - **PostgreSQL**
 - **Prisma 6**
 - **ESLint**
@@ -38,7 +39,7 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
 - [x] Database connection, initial menu data, and category navigation
 - [x] Interactive order summary (cart), validation, and order creation
 - [x] Admin panel for pending kitchen orders and product catalog with pagination and search
-- [ ] Forms to create and edit products with image upload
+- [x] Forms to create and edit products with image upload
 - [ ] Automatic live updates for kitchen orders and the public ready-to-pick-up screen
 
 ### Local Installation
@@ -56,7 +57,7 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
    npm install
    ```
 
-3. Copy `.env.example` to `.env` and add your PostgreSQL `DATABASE_URL`:
+3. Copy `.env.example` to `.env` and add your PostgreSQL `DATABASE_URL` and Cloudinary public variables (`NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME` and `NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET`):
 
    ```bash
    cp .env.example .env
@@ -101,7 +102,8 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
 - **Zustand 5**
 - **Zod 4**
 - **React-Toastify**
-- **Heroicons**
+- **Cloudinary** (`next-cloudinary`)
+- **Heroicons** & **React Icons**
 - **PostgreSQL**
 - **Prisma 6**
 - **ESLint**
@@ -112,7 +114,7 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
 - [x] Conexión a base de datos, carga inicial de la carta y navegación por categorías
 - [x] Resumen interactivo del pedido (carrito), validación y envío de órdenes
 - [x] Panel de administración de órdenes en cocina y catálogo con paginación y buscador
-- [ ] Formularios de creación y edición de productos con subida de imágenes
+- [x] Formularios de creación y edición de productos con subida de imágenes
 - [ ] Actualización automática en tiempo real para cocina y pantalla pública de pedidos listos
 
 ### Instalación local
@@ -130,7 +132,7 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
    npm install
    ```
 
-3. Copia `.env.example` a `.env` y añade tu `DATABASE_URL` de PostgreSQL:
+3. Copia `.env.example` a `.env` y añade tu `DATABASE_URL` de PostgreSQL y tus variables públicas de Cloudinary (`NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME` y `NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET`):
 
    ```bash
    cp .env.example .env
