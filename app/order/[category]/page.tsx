@@ -1,4 +1,5 @@
 import ProductCard from "@/components/products/ProductCard";
+import Heading from "@/components/ui/Heading";
 import { prisma } from "@/src/lib/prisma";
 import { formatCategoryName } from "@/src/utils";
 
@@ -26,9 +27,7 @@ export default async function OrderPage({
       <h1 className="text-4xl mt-2 text-[#201C1A] font-bold">
         {formatCategoryName(params.category)}
       </h1>
-      <h2 className="text-2xl mt-4 mb-8">
-        Choose and customize your order below
-      </h2>
+      <Heading>Choose and customize your order below</Heading>
       <div className="grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-3 gap-4 items-stretch">
         {products.map((product) => (
           <ProductCard key={product.id} product={product} />

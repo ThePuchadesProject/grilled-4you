@@ -18,8 +18,8 @@ export default function CategoryIcon({ category }: CategoryIconProps) {
 
   const activeClasses = isActive
     ? mobileTab === "order"
-      ? "md:bg-[#d45e58] hover:bg-[#2E2825]"
-      : "bg-[#d45e58]"
+      ? "md:bg-[#FFB31A] md:text-[#201C1A] hover:bg-[#2E2825]"
+      : "bg-[#FFB31A] text-[#201C1A]"
     : "hover:bg-[#2E2825]";
 
   return (
