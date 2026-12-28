@@ -7,7 +7,7 @@ export default function GoBackButton() {
   return (
     <button
       onClick={() => router.back()}
-      className="bg-[#FFB31A] w-full lg:w-auto text-xl px-10 py-3 text-center font-bold cursor-pointer"
+      className="bg-[#FFB31A] hover:bg-[#e5a015] text-[#201C1A] w-full sm:w-auto rounded-md text-base px-6 py-2.5 text-center font-bold transition-colors cursor-pointer"
     >
       Return
     </button>

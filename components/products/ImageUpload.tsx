@@ -91,7 +91,7 @@ export default function ImageUpload({ image }: { image: string | undefined }) {
       {image && !previewUrl && (
         <div className="space-y-2">
           <label>Actual image:</label>
-          <div className="relative w-64 h-64">
+          <div className="relative w-full max-w-[16rem] h-56 sm:h-64">
             <Image
               fill
               sizes="256px"

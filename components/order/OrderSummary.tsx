@@ -69,13 +69,13 @@ export default function OrderSummary() {
             <input
               type="text"
               placeholder="Your Name"
-              className="bg-gray-100 border-gray-200 p-2 w-full"
+              className="bg-gray-100 border border-gray-300 rounded-md p-2.5 w-full focus:outline-none focus:ring-2 focus:ring-[#D7342A]/30 focus:border-[#D7342A]"
               name="name"
             />
             <input
               type="submit"
               disabled={isSubmitting}
-              className="py-2 rounded uppercase text-white bg-black disabled:opacity-50 disabled:cursor-not-allowed w-full text-center cursor-pointer font-bold"
+              className="py-2.5 rounded-md uppercase text-white bg-[#201C1A] hover:bg-stone-800 disabled:opacity-50 disabled:cursor-not-allowed w-full text-center transition-colors cursor-pointer font-bold"
               value={isSubmitting ? "Sending..." : "Confirm order"}
             />
           </form>

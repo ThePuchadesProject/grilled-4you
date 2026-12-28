@@ -12,7 +12,7 @@ export default function AddProductButton({ product }: AddProductButtonProps) {
   return (
     <button
       type="button"
-      className="bg-[#D7342A] hover:bg-[#AE261E] text-white w-full mt-5 p-3 uppercase font-bold cursor-pointer"
+      className="bg-[#D7342A] hover:bg-[#AE261E] text-white w-full mt-5 p-3 rounded-md uppercase font-bold transition-colors cursor-pointer"
       onClick={() => addToOrder(product)}
     >
       Add

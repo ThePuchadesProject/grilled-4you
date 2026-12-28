@@ -42,7 +42,7 @@ export default function EditProductForm({ children }: { children: ReactNode }) {
   };
   return (
     <>
-      <div className="bg-white mt-10 px-5 py-10 rounded-md shadow-md max-w-3xl mx-auto">
+      <div className="bg-white mt-6 sm:mt-10 px-4 sm:px-6 py-6 sm:py-10 rounded-md shadow-md max-w-3xl mx-auto">
         <form className="space-y-5" action={handleSubmit}>
           {children}
 
@@ -50,7 +50,7 @@ export default function EditProductForm({ children }: { children: ReactNode }) {
             type="submit"
             disabled={isSubmitting}
             value={isSubmitting ? "Saving..." : "Save Changes"}
-            className="bg-[#D7342A] hover:bg-[#AE261E] disabled:opacity-50 disabled:cursor-not-allowed text-white w-full mt-5 p-3 uppercase font-bold cursor-pointer"
+            className="bg-[#D7342A] hover:bg-[#AE261E] disabled:opacity-50 disabled:cursor-not-allowed text-white w-full mt-5 p-3 rounded-md uppercase font-bold transition-colors cursor-pointer"
           />
         </form>
       </div>

@@ -10,7 +10,7 @@ type ProductCardProps = {
 export default function ProductCard({ product }: ProductCardProps) {
   const imagePath = getImagePath(product.image);
   return (
-    <div className="border bg-white flex flex-col">
+    <div className="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow bg-white flex flex-col">
       <Image
         src={imagePath}
         alt={`Product Image: ${product.name}`}

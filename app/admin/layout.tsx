@@ -13,8 +13,8 @@ export default async function AdminLayout({
           <AdminSidebar />
         </aside>
 
-        <main className="md:flex-1 md:h-screen md:overflow-y-auto bg-gray-100 p-5">
-          {children}
+        <main className="md:flex-1 md:h-screen md:overflow-y-auto bg-gray-100 p-5 md:p-8">
+          <div className="max-w-7xl mx-auto">{children}</div>
         </main>
       </div>
 

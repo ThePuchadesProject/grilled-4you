@@ -29,12 +29,12 @@ export default function ProductSearchForm() {
   };
 
   return (
-    <form action={handleSearchForm} className="flex items-center">
+    <form action={handleSearchForm} className="flex items-center w-full lg:w-80">
       <div className="relative flex-1">
         <input
           type="text"
           placeholder="Search for Product"
-          className="p-2 pr-8 placeholder-gray-400 w-full"
+          className="p-2.5 pr-8 rounded-l-md border border-gray-300 border-r-0 bg-white placeholder-gray-400 w-full focus:outline-none focus:ring-2 focus:ring-[#D7342A]/30 focus:border-[#D7342A]"
           name="search"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
@@ -54,7 +54,7 @@ export default function ProductSearchForm() {
       <input
         type="submit"
         value={"Search"}
-        className="bg-[#D7342A] hover:bg-[#AE261E] p-2 uppercase text-white cursor-pointer"
+        className="bg-[#D7342A] hover:bg-[#AE261E] px-4 py-2.5 rounded-r-md border border-[#D7342A] uppercase font-bold text-sm text-white transition-colors cursor-pointer"
       />
     </form>
   );

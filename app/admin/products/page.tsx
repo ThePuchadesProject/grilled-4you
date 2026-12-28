@@ -49,10 +49,10 @@ export default async function ProductsPage({
     <>
       <Heading>Manage Products</Heading>
 
-      <div className="flex flex-col lg:flex-row lg:justify-between gap-5">
+      <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
         <Link
           href={"/admin/products/new"}
-          className="bg-[#FFB31A] w-full lg:w-auto text-xl px-10 py-3 text-center font-bold cursor-pointer"
+          className="bg-[#FFB31A] hover:bg-[#e5a015] text-[#201C1A] w-full lg:w-auto rounded-md text-base px-6 py-2.5 text-center font-bold transition-colors cursor-pointer"
         >
           Create Product
         </Link>
