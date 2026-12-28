@@ -1,7 +1,9 @@
+import ProductSearchForm from "@/components/products/ProductSearchForm";
 import ProductsPagination from "@/components/products/ProductsPagination";
 import ProductTable from "@/components/products/ProductsTable";
 import Heading from "@/components/ui/Heading";
 import { prisma } from "@/src/lib/prisma";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 
 async function productCount() {
@@ -46,6 +48,17 @@ export default async function ProductsPage({
   return (
     <>
       <Heading>Manage Products</Heading>
+
+      <div className="flex flex-col lg:flex-row lg:justify-between gap-5">
+        <Link
+          href={"/admin/products/new"}
+          className="bg-[#FFB31A] w-full lg:w-auto text-xl px-10 py-3 text-center font-bold cursor-pointer"
+        >
+          Create Product
+        </Link>
+
+        <ProductSearchForm />
+      </div>
 
       <ProductTable products={products} />
 
