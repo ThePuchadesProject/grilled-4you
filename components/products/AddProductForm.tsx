@@ -1,7 +1,7 @@
 "use client";
 
 import { createProduct } from "@/actions/create-product-action";
-import { ProductSchema } from "@/src/schema";
+import { ProductFormSchema } from "@/src/schema";
 import { useRouter } from "next/navigation";
 import { ReactNode, useState } from "react";
 import { toast } from "react-toastify";
@@ -15,9 +15,8 @@ export default function AddProductForm({ children }: { children: ReactNode }) {
       name: formData.get("name"),
       price: formData.get("price"),
       categoryId: formData.get("categoryId"),
-      image: formData.get("image"),
     };
-    const result = ProductSchema.safeParse(data);
+    const result = ProductFormSchema.safeParse(data);
     if (!result.success) {
       result.error.issues.forEach((issue) => {
         toast.error(issue.message);
@@ -25,8 +24,14 @@ export default function AddProductForm({ children }: { children: ReactNode }) {
       return;
     }
 
+    const imageFile = formData.get("imageFile");
+    if (!(imageFile instanceof File) || imageFile.size === 0) {
+      toast.error("The image is mandatory");
+      return;
+    }
+
     setIsSubmitting(true);
-    const response = await createProduct(result.data);
+    const response = await createProduct(formData);
     setIsSubmitting(false);
 
     if (response?.errors) {

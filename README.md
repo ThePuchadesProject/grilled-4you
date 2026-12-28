@@ -57,7 +57,7 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
    npm install
    ```
 
-3. Copy `.env.example` to `.env` and add your PostgreSQL `DATABASE_URL` and Cloudinary public variables (`NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME` and `NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET`):
+3. Copy `.env.example` to `.env` and add your PostgreSQL `DATABASE_URL` and Cloudinary variables (`NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`, `NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET`, and private server-only `CLOUDINARY_API_KEY` / `CLOUDINARY_API_SECRET` to delete replaced images):
 
    ```bash
    cp .env.example .env
@@ -132,7 +132,7 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
    npm install
    ```
 
-3. Copia `.env.example` a `.env` y añade tu `DATABASE_URL` de PostgreSQL y tus variables públicas de Cloudinary (`NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME` y `NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET`):
+3. Copia `.env.example` a `.env` y añade tu `DATABASE_URL` de PostgreSQL y tus variables de Cloudinary (`NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`, `NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET`, y las claves privadas de servidor `CLOUDINARY_API_KEY` / `CLOUDINARY_API_SECRET` para borrar imágenes reemplazadas):
 
    ```bash
    cp .env.example .env

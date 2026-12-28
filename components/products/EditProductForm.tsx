@@ -1,7 +1,7 @@
 "use client";
 
 import { updateProduct } from "@/actions/update-product-action";
-import { ProductSchema } from "@/src/schema";
+import { ProductFormSchema } from "@/src/schema";
 import { useParams, useRouter } from "next/navigation";
 import { ReactNode, useState } from "react";
 import { toast } from "react-toastify";
@@ -17,9 +17,8 @@ export default function EditProductForm({ children }: { children: ReactNode }) {
       name: formData.get("name"),
       price: formData.get("price"),
       categoryId: formData.get("categoryId"),
-      image: formData.get("image"),
     };
-    const result = ProductSchema.safeParse(data);
+    const result = ProductFormSchema.safeParse(data);
     if (!result.success) {
       result.error.issues.forEach((issue) => {
         toast.error(issue.message);
@@ -28,7 +27,7 @@ export default function EditProductForm({ children }: { children: ReactNode }) {
     }
 
     setIsSubmitting(true);
-    const response = await updateProduct(result.data, id);
+    const response = await updateProduct(formData, id);
     setIsSubmitting(false);
 
     if (response?.errors) {

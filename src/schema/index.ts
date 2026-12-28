@@ -25,7 +25,7 @@ export const SearchSchema = z.object({
   search: z.string().trim().min(1, { message: "The search cannot be empty" }),
 });
 
-export const ProductSchema = z.object({
+export const ProductFormSchema = z.object({
   name: z
     .string()
     .trim()
@@ -43,5 +43,8 @@ export const ProductSchema = z.object({
     })
     .int({ message: "Invalid category" })
     .min(1, { message: "The category is mandatory" }),
+});
+
+export const ProductSchema = ProductFormSchema.extend({
   image: z.string().min(1, { message: "The image is mandatory" }),
 });
