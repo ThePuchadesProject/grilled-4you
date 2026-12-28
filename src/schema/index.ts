@@ -24,3 +24,23 @@ export const OrderIdSchema = z.object({
 export const SearchSchema = z.object({
   search: z.string().trim().min(1, { message: "The search cannot be empty" }),
 });
+
+export const ProductSchema = z.object({
+  name: z
+    .string()
+    .trim()
+    .min(1, { message: "The product name cannot be left blank" }),
+
+  price: z.coerce
+    .number({
+      error: "The price must be a valid number",
+    })
+    .positive({ message: "Invalid price" }),
+
+  categoryId: z.coerce
+    .number({
+      error: "The category is mandatory",
+    })
+    .int({ message: "Invalid category" })
+    .min(1, { message: "The category is mandatory" }),
+});
