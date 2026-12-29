@@ -41,7 +41,7 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
 - [x] Interactive order summary (cart), validation, and order creation
 - [x] Admin panel for pending kitchen orders and product catalog with pagination and search
 - [x] Forms to create, edit, and delete products with image upload
-- [ ] Automatic live updates for kitchen orders and the public ready-to-pick-up screen
+- [x] Automatic live updates for kitchen orders and the public ready-to-pick-up screen
 
 ### Local Installation
 
@@ -78,7 +78,7 @@ Customers can browse the menu by categories (burgers, hot dogs, sides, drinks, c
    npm run dev
    ```
 
-6. Open `http://localhost:3000/order` in your browser.
+6. Open `http://localhost:3000` in your browser.
 
 ### Author
 
@@ -117,7 +117,7 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
 - [x] Resumen interactivo del pedido (carrito), validación y envío de órdenes
 - [x] Panel de administración de órdenes en cocina y catálogo con paginación y buscador
 - [x] Formularios de creación, edición y borrado de productos con subida de imágenes
-- [ ] Actualización automática en tiempo real para cocina y pantalla pública de pedidos listos
+- [x] Actualización automática en tiempo real para cocina y pantalla pública de pedidos listos
 
 ### Instalación local
 
@@ -154,7 +154,7 @@ Los clientes pueden recorrer la carta por categorías (hamburguesas, perritos ca
    npm run dev
    ```
 
-6. Abre `http://localhost:3000/order` en tu navegador.
+6. Abre `http://localhost:3000` en tu navegador.
 
 ### Autor
 

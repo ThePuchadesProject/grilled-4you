@@ -8,8 +8,12 @@ const font = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Grilled 4you",
-  description: "Grilled 4you",
+  title: {
+    default: "Grilled 4you",
+    template: "%s | Grilled 4you",
+  },
+  description:
+    "Self-service restaurant kiosk and kitchen management web application.",
 };
 
 export default function RootLayout({

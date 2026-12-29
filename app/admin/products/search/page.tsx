@@ -1,9 +1,14 @@
+import type { Metadata } from "next";
 import ProductSearchForm from "@/components/products/ProductSearchForm";
 import ProductTable from "@/components/products/ProductsTable";
 import Heading from "@/components/ui/Heading";
 import { Prisma } from "@/src/generated/prisma/client";
 import { prisma } from "@/src/lib/prisma";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Search Products",
+};
 
 type SearchPageProps = {
   searchParams: {

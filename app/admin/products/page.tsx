@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import ProductSearchForm from "@/components/products/ProductSearchForm";
 import ProductsPagination from "@/components/products/ProductsPagination";
 import ProductTable from "@/components/products/ProductsTable";
@@ -5,6 +6,10 @@ import Heading from "@/components/ui/Heading";
 import { prisma } from "@/src/lib/prisma";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+
+export const metadata: Metadata = {
+  title: "Manage Products",
+};
 
 async function productCount() {
   return await prisma.product.count();

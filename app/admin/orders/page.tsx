@@ -10,12 +10,16 @@ export default function OrdersPage() {
     fetch(url)
       .then((res) => res.json())
       .then((data) => data);
-  const { data, isLoading, mutate } = useSWR<OrderWithProducts[]>(url, fetcher, {
-    refreshInterval: 60000,
-    revalidateOnFocus: false,
-  });
+  const { data, isLoading, mutate } = useSWR<OrderWithProducts[]>(
+    url,
+    fetcher,
+    {
+      refreshInterval: 60000,
+      revalidateOnFocus: false,
+    },
+  );
 
-  if (isLoading) return "Loading...";
+  if (isLoading) return <p>Loading...</p>;
 
   if (data)
     return (

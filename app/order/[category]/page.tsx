@@ -1,7 +1,18 @@
+import type { Metadata } from "next";
 import ProductCard from "@/components/products/ProductCard";
 import Heading from "@/components/ui/Heading";
 import { prisma } from "@/src/lib/prisma";
 import { formatCategoryName } from "@/src/utils";
+
+export function generateMetadata({
+  params,
+}: {
+  params: { category: string };
+}): Metadata {
+  return {
+    title: formatCategoryName(params.category),
+  };
+}
 
 async function getProducts(category: string) {
   const products = await prisma.product.findMany({
